@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore-NGBao", "BookStore-NGBao\BookStore-NGBao.csproj", "{9E2CB687-AA09-46B7-A308-A3F3532FE79D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "Services\Services.csproj", "{262FBE20-B8DB-4A55-8D9C-CED13B363D04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Repository", "BookStore.Repository\BookStore.Repository.csproj", "{7A9AD962-2B62-4C4D-A928-8A53DB69ECB5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E2CB687-AA09-46B7-A308-A3F3532FE79D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E2CB687-AA09-46B7-A308-A3F3532FE79D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E2CB687-AA09-46B7-A308-A3F3532FE79D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E2CB687-AA09-46B7-A308-A3F3532FE79D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{262FBE20-B8DB-4A55-8D9C-CED13B363D04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{262FBE20-B8DB-4A55-8D9C-CED13B363D04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{262FBE20-B8DB-4A55-8D9C-CED13B363D04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{262FBE20-B8DB-4A55-8D9C-CED13B363D04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A9AD962-2B62-4C4D-A928-8A53DB69ECB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A9AD962-2B62-4C4D-A928-8A53DB69ECB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A9AD962-2B62-4C4D-A928-8A53DB69ECB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A9AD962-2B62-4C4D-A928-8A53DB69ECB5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D1AF4B1-DEC7-42C9-9FC0-661AF290993D}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BookManager/BookManager.csproj" />
+  <Project Path="Repository/Repository.csproj" />
+  <Project Path="Services/Services.csproj" />
+</Solution>
